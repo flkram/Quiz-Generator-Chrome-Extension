@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="45%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="qStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+  </defs>
+
+  <!-- rounded gradient background -->
+  <rect width="128" height="128" rx="26" fill="url(#bg)"/>
+
+  <!-- outer Q ring -->
+  <circle cx="64" cy="58" r="32" fill="none" stroke="url(#qStroke)" stroke-width="8"/>
+
+  <!-- inner cut-out to stylize the Q -->
+  <circle cx="64" cy="58" r="18" fill="none" stroke="#0f172a" stroke-width="6" opacity="0.9"/>
+
+  <!-- Q tail -->
+  <path d="M84 78 L96 90" stroke="url(#qStroke)" stroke-width="8" stroke-linecap="round"/>
+</svg>
